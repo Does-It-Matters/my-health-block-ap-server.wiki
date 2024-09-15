@@ -18,6 +18,8 @@
 - [x] 팀원에게 멀티 모듈, 방향성 소개 [[go! |04_001. 팀원에게 멀티 모듈 및 방향성 소개]] - (24.09.04.)
 - [ ] 도메인 별로 api, impl 두 모듈 분리 [[go! |04_002. 도메인 별로 api, impl 두 모듈 분리]] - (24.09.12. ~ 진행 중)
 - [ ] jpa, mybatis, mongo 어댑터 모듈로 분리 [[go! |04_003. jpa, mybatis, mongo 어댑터 모듈로 분리]] - (24.09.15. ~ 일단 진행 중)
+- [ ] 도메인 별로 controller 모듈 분리
+- [ ] exception 모듈 분리
 
 ### [[5. MSA |05. Microservice Architecture]]
 
